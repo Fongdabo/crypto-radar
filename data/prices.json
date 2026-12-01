@@ -2,55 +2,55 @@
  {
   "token": "NXPC",
   "game": "MapleStory Universe",
-  "price_usd": 0.128,
-  "mcap_usd": 41480000,
-  "change_24h_pct": -3.74,
-  "as_of": "2026-11-28 20:45 UTC",
+  "price_usd": 0.1272,
+  "mcap_usd": 41210000,
+  "change_24h_pct": 0.14,
+  "as_of": "2026-11-30 20:15 UTC",
   "source": "EGamers"
  },
  {
   "token": "SAND",
   "game": "The Sandbox",
-  "price_usd": 0.0328,
-  "mcap_usd": 96338658,
-  "change_24h_pct": -0.79,
-  "as_of": "2026-11-29 23:48 UTC",
+  "price_usd": 0.0343,
+  "mcap_usd": 100797142,
+  "change_24h_pct": 4.92,
+  "as_of": "2026-11-30 23:48 UTC",
   "source": "MetaMask"
  },
  {
   "token": "AXS",
   "game": "Axie Infinity",
-  "price_usd": 0.6092,
-  "mcap_usd": 107033250,
-  "change_24h_pct": -1.76,
-  "as_of": "2026-11-29 23:48 UTC",
+  "price_usd": 0.6499,
+  "mcap_usd": 114119991,
+  "change_24h_pct": 6.69,
+  "as_of": "2026-11-30 23:48 UTC",
   "source": "MetaMask"
  },
  {
   "token": "IMX",
   "game": "Immutable",
-  "price_usd": 0.0887,
-  "mcap_usd": 80244554,
-  "change_24h_pct": -2.0,
-  "as_of": "2026-11-29 23:48 UTC",
+  "price_usd": 0.0924,
+  "mcap_usd": 83554216,
+  "change_24h_pct": 3.81,
+  "as_of": "2026-11-30 23:48 UTC",
   "source": "MetaMask"
  },
  {
   "token": "ILV",
   "game": "Illuvium",
-  "price_usd": 2.19,
-  "mcap_usd": 18180373,
-  "change_24h_pct": -0.2,
-  "as_of": "2026-11-29 23:48 UTC",
+  "price_usd": 2.25,
+  "mcap_usd": 18633955,
+  "change_24h_pct": 2.6,
+  "as_of": "2026-11-30 23:48 UTC",
   "source": "MetaMask"
  },
  {
   "token": "GUN",
   "game": "Off The Grid",
-  "price_usd": 0.001358,
-  "mcap_usd": 5530000,
-  "change_24h_pct": -3.54,
-  "as_of": "2026-11-29 23:48 UTC",
-  "source": "KuCoin"
+  "price_usd": 0.001457,
+  "mcap_usd": 6046679,
+  "change_24h_pct": 3.63,
+  "as_of": "2026-11-30 23:48 UTC",
+  "source": "CoinMarketCap"
  }
 ]
