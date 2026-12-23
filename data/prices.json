@@ -2,46 +2,46 @@
  {
   "token": "NXPC",
   "game": "MapleStory Universe",
-  "price_usd": 0.0995,
-  "mcap_usd": 22520000,
-  "change_24h_pct": 0.1,
-  "as_of": "2026-12-21 19:45 UTC",
-  "source": "EGamers (ตารางราคา Binance ราว $0.0971)"
+  "price_usd": 0.0977,
+  "mcap_usd": 22120000,
+  "change_24h_pct": -1.73,
+  "as_of": "2026-12-22 18:15 UTC",
+  "source": "EGamers (ตารางราคา Binance/Bybit ราว $0.1007)"
  },
  {
   "token": "SAND",
   "game": "The Sandbox",
-  "price_usd": 0.0276,
-  "mcap_usd": 81141683,
-  "change_24h_pct": -4.48,
-  "as_of": "2026-12-21 23:51 UTC",
+  "price_usd": 0.028,
+  "mcap_usd": 82284532,
+  "change_24h_pct": 1.5,
+  "as_of": "2026-12-22 23:51 UTC",
   "source": "MetaMask"
  },
  {
   "token": "AXS",
   "game": "Axie Infinity",
-  "price_usd": 0.5016,
-  "mcap_usd": 88268441,
-  "change_24h_pct": -4.49,
-  "as_of": "2026-12-21 23:51 UTC",
+  "price_usd": 0.5226,
+  "mcap_usd": 91976012,
+  "change_24h_pct": 4.09,
+  "as_of": "2026-12-22 23:51 UTC",
   "source": "MetaMask"
  },
  {
   "token": "IMX",
   "game": "Immutable",
-  "price_usd": 0.0692,
-  "mcap_usd": 62545159,
-  "change_24h_pct": -2.1,
-  "as_of": "2026-12-21 23:51 UTC",
+  "price_usd": 0.0658,
+  "mcap_usd": 59486216,
+  "change_24h_pct": -4.78,
+  "as_of": "2026-12-22 23:51 UTC",
   "source": "MetaMask"
  },
  {
   "token": "ILV",
   "game": "Illuvium",
-  "price_usd": 1.88,
-  "mcap_usd": 15592498,
-  "change_24h_pct": -4.65,
-  "as_of": "2026-12-21 UTC",
+  "price_usd": 1.94,
+  "mcap_usd": 16106279,
+  "change_24h_pct": 3.26,
+  "as_of": "2026-12-22 UTC",
   "source": "MetaMask"
  },
  {
