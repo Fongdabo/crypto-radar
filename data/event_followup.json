@@ -29,26 +29,26 @@
   "event": "NXPC เผาราว 95.7 ล้านเหรียญ",
   "token": "NXPC",
   "date": "2026-12-31",
-  "before_price": null,
-  "before_date": "",
+  "before_price": 0.0965,
+  "before_date": "2026-12-29",
   "now_price": null,
   "now_date": "",
   "change_pct": null,
   "check_date": "",
   "status": "รอเหตุการณ์",
-  "note": "ยังไม่มีวันแน่นอน ภายใน ธ.ค. จะเริ่มนับเมื่อโครงการประกาศว่าเผาแล้ว"
+  "note": "บันทึกราคาก่อนเหตุการณ์ $0.0965 (29 ธ.ค.) · EGamers มีหัวข่าวว่า Nexpace เผาเหรียญใน Recycle Vault และเริ่มเผารายสัปดาห์แล้ว แต่ยังไม่พบยอดหรือวันที่ที่ยืนยันได้ จะเริ่มนับเมื่อยืนยันการเผา"
  },
  {
   "event": "Illuvium Overworld เปิด",
   "token": "ILV",
   "date": "2026-12-31",
-  "before_price": null,
-  "before_date": "",
+  "before_price": 1.86,
+  "before_date": "2026-12-29",
   "now_price": null,
   "now_date": "",
   "change_pct": null,
   "check_date": "",
   "status": "รอเหตุการณ์",
-  "note": "กำหนดราวปลาย ธ.ค. จะเริ่มนับเมื่อเกมเปิดจริง"
+  "note": "บันทึกราคาก่อนเหตุการณ์ $1.86 (29 ธ.ค.) · กำหนดราวปลาย ธ.ค. ยังไม่มีประกาศวันเปิดแน่นอน จะเริ่มนับเมื่อเกมเปิดจริง"
  }
 ]
