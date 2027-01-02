@@ -11,37 +11,37 @@
  {
   "token": "SAND",
   "game": "The Sandbox",
-  "price_usd": 0.0275,
-  "mcap_usd": 80650599,
-  "change_24h_pct": -5.85,
-  "as_of": "2026-12-31 23:51 UTC",
+  "price_usd": 0.0262,
+  "mcap_usd": 77042872,
+  "change_24h_pct": -4.41,
+  "as_of": "2027-01-01 23:51 UTC",
   "source": "MetaMask"
  },
  {
   "token": "AXS",
   "game": "Axie Infinity",
-  "price_usd": 0.5384,
-  "mcap_usd": 94852846,
-  "change_24h_pct": 0.69,
-  "as_of": "2026-12-31 23:51 UTC",
+  "price_usd": 0.517,
+  "mcap_usd": 91080531,
+  "change_24h_pct": -4.06,
+  "as_of": "2027-01-01 23:51 UTC",
   "source": "MetaMask"
  },
  {
   "token": "IMX",
   "game": "Immutable",
-  "price_usd": 0.0702,
-  "mcap_usd": 63501816,
-  "change_24h_pct": 0.68,
-  "as_of": "2026-12-31 23:51 UTC",
+  "price_usd": 0.0662,
+  "mcap_usd": 59896050,
+  "change_24h_pct": -5.6,
+  "as_of": "2027-01-01 23:51 UTC",
   "source": "MetaMask"
  },
  {
   "token": "ILV",
   "game": "Illuvium",
-  "price_usd": 1.92,
-  "mcap_usd": 15881448,
-  "change_24h_pct": 0.75,
-  "as_of": "2026-12-31 UTC",
+  "price_usd": 1.86,
+  "mcap_usd": 15387804,
+  "change_24h_pct": -3.05,
+  "as_of": "2027-01-01 UTC",
   "source": "MetaMask"
  },
  {
